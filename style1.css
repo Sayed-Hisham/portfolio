@@ -37,7 +37,7 @@ header {
 }
 
 .logo {
-    color: #38bdf8;
+    color:  #871616;
     font-size: 24px;
 }
 
@@ -55,7 +55,7 @@ header {
 }
 
 .nav-links a:hover {
-    color: #38bdf8;
+    color:  #871616;
 }
 
 /* Hero */
@@ -78,7 +78,7 @@ header {
     height: 180px;
     object-fit: cover;
     border-radius: 50%;
-    border: 5px solid #38bdf8;
+    border: 5px solid  #871616;
     margin-bottom: 20px;
 }
 .hero-content p:first-child {
@@ -87,7 +87,7 @@ header {
 
 .hero h1 {
     font-size: 60px;
-    color: #38bdf8;
+    color: #871616;
     margin: 10px 0;
 }
 
@@ -103,8 +103,8 @@ header {
     margin-top: 25px;
     padding: 12px 25px;
 
-    background: #38bdf8;
-    color: #0f172a;
+    background:  #871616;
+    color: #f2f4fa;
 
     text-decoration: none;
     font-weight: bold;
@@ -130,7 +130,7 @@ header {
     text-align: center;
     font-size: 36px;
     margin-bottom: 40px;
-    color: #1e3a8a;
+    color:  #871616;
 }
 
 /* About */
@@ -178,7 +178,7 @@ header {
 
 .skill:hover {
     transform: translateY(-5px);
-    background: #38bdf8;
+    background:  #871616;
 }
 
 /* Projects */
@@ -213,7 +213,7 @@ header {
 }
 
 .project-card a {
-    color: #0284c7;
+    color:  #871616;
     text-decoration: none;
     font-weight: bold;
 }
